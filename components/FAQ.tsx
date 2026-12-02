@@ -4,7 +4,6 @@ import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef, useState } from "react";
 import { track } from "@/lib/analytics";
-import Link from "next/link";
 import { Plus, Minus } from "lucide-react";
 
 type FAQEntry = {
@@ -26,20 +25,17 @@ const FAQ_DATA: FAQEntry[] = [
         xBuilders is comprised of veteran founders, operators, and investors
         from Google, Salesforce, Capital One, and Coinbase, who have extensive
         experience running accelerators across AI, Fintech, and Blockchain.
-        The team teaches the MS&amp;E447 AI Sovereignty &amp; Entrepreneurship
-        course at Stanford University’s School of Engineering, runs the
-        Stanford Openlab Open Source AI Seminar, and has run the Stanford
-        Blockchain Accelerator for the last <strong>5</strong> years, helping{" "}
-        <strong>85+</strong> projects collectively raise over{" "}
-        <strong>$1B</strong> from leading funds with multiple unicorn
-        successes. The xBuilders team has also run AI accelerators for
+        The team has run the Stanford Blockchain Accelerator for the last{" "}
+        <strong>5</strong> years, helping <strong>85+</strong> projects
+        collectively raise over <strong>$1B</strong> from leading funds with
+        multiple unicorn successes. The xBuilders team has also run AI
+        accelerators for
         Cornell/IC3, and has extensive experience building and operating the
         Google for Startups accelerator program for dozens of cohorts across
         AI, innovation, and software technologies. Accelerator programming is
-        based on Stanford University’s startup methodologies and courses, and
-        the extensive experience of the team as founders, operators, and
-        investors running accelerators for SBA, Google for Startups,
-        and Cardinal Ventures.
+        based on the extensive experience of the team as founders, operators,
+        and investors running accelerators for SBA, Google for Startups, and
+        Cardinal Ventures.
       </>
     ),
   },
@@ -56,12 +52,12 @@ const FAQ_DATA: FAQEntry[] = [
   {
     question: "Is the program remote?",
     answer:
-      "The 3-month program is primarily remote, except for an in-person graduation at Stanford towards the end of the program.",
+      "The 3-month program is primarily remote, except for an in-person graduation in Silicon Valley towards the end of the program.",
   },
   {
     question: "What is the application deadline?",
     answer:
-      "Applications close on November 15, 2026. Applicants are reviewed and accepted on a rolling basis, so apply as early as you can.",
+      "Applications for Cohort 2 closed on November 15, 2026.",
   },
   {
     question: "When does Cohort 2 start?",
@@ -76,8 +72,7 @@ const FAQ_DATA: FAQEntry[] = [
     question: "What happened with Cohort 1?",
     answer: (
       <>
-        Cohort 1 wrapped up in July 2026: 10 teams graduated at Stanford,
-        alumni raised US$1.5M within 30 days of graduation, and every team
+        Cohort 1 wrapped up in July 2026: 10 teams graduated, alumni raised US$1.5M within 30 days of graduation, and every team
         presented at Demo Day. Check out the{" "}
         <a
           href="#highlights"
@@ -94,15 +89,15 @@ const FAQ_DATA: FAQEntry[] = [
 function ApplicationsOpenAnswer() {
   return (
     <>
-      Applications are open now.{" "}
-      <Link
-        href="/apply"
+      Not right now. Applications for Cohort 2 closed on November 15, 2026.
+      To hear about future cohorts, email{" "}
+      <a
+        href="mailto:apollo@0g.ai"
         className="text-brand-purple-500 hover:text-brand-purple-400 font-medium underline underline-offset-4 transition-colors"
       >
-        Apply to Cohort 2
-      </Link>{" "}
-      before November 15, 2026. Teams are reviewed and accepted on a rolling
-      basis, so early applications have the best chance.
+        apollo@0g.ai
+      </a>
+      .
     </>
   );
 }
