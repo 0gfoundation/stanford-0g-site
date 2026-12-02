@@ -3,7 +3,6 @@
 import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
-import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
 export default function CTA() {
@@ -46,11 +45,11 @@ export default function CTA() {
           className="text-center"
         >
           <h2 className="text-4xl md:text-6xl font-bold mb-6 text-gray-900">
-            Ready to <span className="text-gradient">Accelerate</span>?
+            Cohort 2 Applications <span className="text-gradient">Are Closed</span>
           </h2>
           <p className="text-xl text-gray-600 mb-10 max-w-2xl mx-auto">
-            Cohort 2 applications close November 15. Teams are accepted on a
-            rolling basis, so the earlier you apply, the better.
+            Thank you to everyone who applied. Want to hear about future
+            cohorts or have a question? Get in touch.
           </p>
 
           {/* CTA Button */}
@@ -59,25 +58,16 @@ export default function CTA() {
             whileTap={{ scale: 0.95 }}
             className="inline-block"
           >
-            <Link
-              href="/apply"
-              className="inline-flex items-center gap-3 bg-gradient-to-r from-brand-purple-500 to-brand-purple-400 text-white px-10 py-5 rounded-full font-medium text-xl hover:shadow-2xl hover:shadow-brand-purple-500/40 transition-all"
-            >
-              Apply Now
-              <ArrowRight size={24} />
-            </Link>
-          </motion.div>
-
-          {/* Contact */}
-          <p className="text-gray-500 mt-8">
-            Questions?{" "}
             <a
               href="mailto:apollo@0g.ai"
-              className="text-brand-purple-500 hover:text-brand-purple-400 transition-colors font-medium"
+              className="inline-flex items-center gap-3 bg-gradient-to-r from-brand-purple-500 to-brand-purple-400 text-white px-10 py-5 rounded-full font-medium text-xl hover:shadow-2xl hover:shadow-brand-purple-500/40 transition-all"
             >
-              apollo@0g.ai
+              Contact Us
+              <ArrowRight size={24} />
             </a>
-          </p>
+          </motion.div>
+
+          <p className="text-gray-500 mt-8">apollo@0g.ai</p>
         </motion.div>
       </div>
     </section>

@@ -2,7 +2,6 @@
 
 import { motion, useScroll, useTransform } from "framer-motion";
 import { ArrowDown } from "lucide-react";
-import Link from "next/link";
 import DotGrid from "./DotGrid";
 
 export default function Hero() {
@@ -93,20 +92,9 @@ export default function Hero() {
 
           {/* CTAs */}
           <div className="flex flex-col items-center gap-4">
-            <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
-              <Link
-                href="/apply"
-                className="bg-gradient-to-r from-brand-purple-500 to-brand-purple-400 text-white px-8 py-4 rounded-full font-medium text-lg hover:shadow-xl hover:shadow-brand-purple-500/30 transition-all inline-block"
-              >
-                Apply Now
-              </Link>
-            </motion.div>
             <div className="inline-flex items-center gap-2 glass px-4 py-2 rounded-full">
-              <span className="relative flex h-2 w-2">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-purple-400 opacity-75"></span>
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-brand-purple-500"></span>
-              </span>
-              <span className="text-sm text-gray-600 font-medium">Applications close Nov 15 · rolling admissions</span>
+              <span className="inline-flex rounded-full h-2 w-2 bg-gray-400"></span>
+              <span className="text-sm text-gray-600 font-medium">Cohort 2 applications are closed</span>
             </div>
           </div>
         </motion.div>
