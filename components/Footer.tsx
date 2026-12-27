@@ -20,7 +20,7 @@ export default function Footer() {
   const socialLinks = [
     { icon: XIcon, href: "https://x.com/0G_labs", label: "X" },
     { icon: Github, href: "https://github.com/0gfoundation", label: "GitHub" },
-    { icon: MessageCircle, href: "https://discord.gg/0glabs", label: "Discord" },
+    { icon: MessageCircle, href: "https://discord.gg/Mc6WUTe9Y8", label: "Discord" },
   ];
 
   return (
