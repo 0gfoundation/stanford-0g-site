@@ -52,7 +52,7 @@ const CASE_STUDIES: CaseStudy[] = [
     category: "Multi-currency stablecoin money app",
     website: "https://pulsar.money",
     usesZeroGFor: "The AI assistant inside their app",
-    body: "Every Pulsar Money user has an in-app assistant that handles notifications, analytics, and actions like transfers and payments. That assistant runs on 0G Private Computer.",
+    body: "Every Pulsar Money user has an in-app assistant that handles notifications, analytics, and actions like transfers and payments. That assistant runs on 0G Private API.",
     label: "Apollo Cohort 1",
     flow: [
       { label: "Pulsar Money user", detail: "Every user gets the assistant", icon: UserRound },
@@ -62,7 +62,7 @@ const CASE_STUDIES: CaseStudy[] = [
         icon: Bot,
       },
       {
-        label: "Private Computer",
+        label: "0G Private API",
         detail: "Where the assistant runs",
         icon: Cpu,
         onZeroG: true,
@@ -88,12 +88,12 @@ const CASE_STUDIES: CaseStudy[] = [
     category: "Agent-native trading products (Mosh Trade)",
     website: "https://uvlabs.ai",
     usesZeroGFor: "On-demand video generation",
-    body: "Mosh creators need fast, reliable video generation directly within their workflow. UV Labs leverages 0G Private Computer to deliver instant, on-demand video creation, priced efficiently per clip. By offloading this heavy workload to specialized 0G compute, they bypass the bottlenecks of standard inference, giving creators seamless, high-performance generation exactly when they need it.",
+    body: "Mosh creators need fast, reliable video generation directly within their workflow. UV Labs leverages 0G Private API to deliver instant, on-demand video creation, priced efficiently per clip. By offloading this heavy workload to specialized 0G compute, they bypass the bottlenecks of standard inference, giving creators seamless, high-performance generation exactly when they need it.",
     label: "Apollo Cohort 1",
     flow: [
       { label: "Mosh creator", detail: "Asks for a clip inside their workflow", icon: UserRound },
       {
-        label: "Private Computer",
+        label: "0G Private API",
         detail: "Specialized 0G compute takes the heavy video workload",
         icon: Cpu,
         onZeroG: true,
